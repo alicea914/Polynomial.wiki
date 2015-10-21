@@ -1,10 +1,10 @@
 # Welcome to the Polynomial Wiki Home Page!
 
-Feel free to explore and acquire knowledge about this repository.
+Feel free to explore and acquire knowledge about this project.
 
 ### What is Polynomial?
 
-Polynomial refers to the name of a homework assignment that I worked on during my studies at the University of Washington, Bothell. This repository is a better version of the homework I did in my Mathematics in Computing class, which aimed to teach us, students, how to write mathematical algorithms using C++. 
+Polynomial refers to the name of a homework assignment that I worked on during my studies at the University of Washington, Bothell. This project is a better version of the homework I did in my Mathematics in Computing class, which aimed to teach us, students, how to write mathematical algorithms using C++. 
 
 In the polynomial homework assignment, we had to develop our own algorithm for arithmetical operations involving, as you guessed it, polynomial functions. This version of polynomial contains added features and functionality that assist the user in doing simple polynomial operations. 
 
