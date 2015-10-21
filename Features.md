@@ -1,5 +1,5 @@
-## Create Polynomials and edit them at will
+### Create Polynomials and edit them at will
 
-## Perform arithmetical operations with polynomials
+### Perform arithmetical operations with polynomials
 
-## Learn more about polynomials
+### Learn more about polynomials
