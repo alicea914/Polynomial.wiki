@@ -8,7 +8,7 @@ Polynomial refers to the name of a homework assignment that I worked on during m
 
 In the polynomial homework assignment, we had to develop our own algorithm for arithmetical operations involving, as you guessed it, polynomial functions. This version of polynomial contains added features and functionality that assist the user in doing simple polynomial operations. 
 
-To know more about the functionality of my polynomial project, please visit the features page.
+To know more about the functionality of polynomial, please visit the features page.
 
 ### Why did you do this?
 
