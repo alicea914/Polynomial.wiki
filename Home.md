@@ -1,4 +1,4 @@
-# Welcome to the Polynomial Wiki Home Page!
+# Welcome!
 
 Feel free to explore and acquire knowledge about this project.
 
